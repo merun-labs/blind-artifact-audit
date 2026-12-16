@@ -20,5 +20,6 @@
     "reproducibility",
     "systems auditing"
   ],
-  "language": "eng"
+  "language": "eng",
+  "version": "1.0.0"
 }
