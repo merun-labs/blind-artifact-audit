@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this artifact or methodology, please cite it as below."
+title: "blind-artifact-audit: Adversarial Blind Artifact Review Protocol for AI-Assisted Engineering (ZND-05)"
+version: "1.0.0"
+date-released: "2026-12-16"
+license: MIT
+repository-code: "https://github.com/merun-labs/blind-artifact-audit"
+authors:
+  - family-names: "Morbeck"
+    given-names: "R."
+    affiliation: "Merun Labs, Brasília, DF, Brazil"
+    orcid: "https://orcid.org/0009-0009-8291-4263"
+keywords:
+  - blind artifact evaluation
+  - AI-assisted engineering
+  - fail-closed gates
+  - hallucination detection
+  - failure taxonomy
+  - reproducibility
+  - systems auditing
