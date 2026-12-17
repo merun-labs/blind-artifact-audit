@@ -1,6 +1,6 @@
 {
   "title": "blind-artifact-audit: Adversarial Blind Artifact Review Protocol for AI-Assisted Engineering (ZND-05)",
-  "description": "Zero-dependency Python reference auditor accompanying ZND-05 ('An Adversarial Blind Artifact Review Protocol for AI-Assisted Systems Engineering'). Strips narrative prose and evaluates raw binary/disassembly/ABBA evidence through six deterministic fail-closed gates (G1_SHA256, G2_PARITY, G3_ISA, G4_RIQR, G5_REGRESSION, G6_CLASS_C) mapped to a three-class failure taxonomy, achieving 12/12 exact verdicts (100% precision/recall) across 12 synthetic artifacts in 275.7 us. Upgraded to v1.2.0 (ACM/IEEE/USENIX dual-silicon standard: bare-metal Windows 11/AMD Zen 2 + Ubuntu 26.04.1/Intel Arrow Lake).",
+  "description": "Zero-dependency Python reference auditor accompanying ZND-05 ('An Adversarial Blind Artifact Review Protocol for AI-Assisted Systems Engineering'). Strips narrative prose and evaluates raw binary/disassembly/ABBA evidence through six deterministic fail-closed gates (G1_SHA256, G2_PARITY, G3_ISA, G4_RIQR, G5_REGRESSION, G6_CLASS_C) mapped to a three-class failure taxonomy, achieving 12/12 exact verdicts (100% precision/recall) across 12 synthetic artifacts in 275.7 us. Upgraded to v1.2.0 (dual-platform validation following ACM/USENIX AE guidelines: bare-metal Windows 11/AMD Zen 2 + Ubuntu 26.04.1/Intel Arrow Lake).",
   "upload_type": "software",
   "access_right": "open",
   "license": "MIT",

@@ -49,5 +49,5 @@ run_tests.bat
 
 Code is released under the **MIT License** (`LICENSE`). Accompanying bilingual preprints (`EN` and `PT-BR`) in `paper/` and on Zenodo are licensed under **CC BY 4.0**.
 
-## v1.2.0 Dual-Silicon Update (ACM/IEEE/USENIX Standard)
-- **Dual-Silicon v1.1 Replication:** `12/12` exact verdicts (`100.0%` precision/recall) replicated on bare-metal Linux (Intel Core Ultra 9 275HX / Ubuntu 26.04.1 / Python 3.14.4) in **`129.3 µs`** (`2.13×` faster than Windows Zen 2).
+## v1.2.0 Dual-Silicon Update (ACM/USENIX AE Guidelines)
+- **Bare-Metal Linux v1.2 Verification ([`results/linux_arrow_lake_v12.txt`](results/linux_arrow_lake_v12.txt)):** `14/14` exact verdicts & failure codes (`TP=7, TN=7, FP=0, FN=0`, `100.0%` precision/recall) verified on bare-metal Intel Core Ultra 9 275HX / Ubuntu 26.04.1 / Python 3.14.4.

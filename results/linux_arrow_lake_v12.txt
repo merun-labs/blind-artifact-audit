@@ -1,0 +1,20 @@
+ZND-05 v1.2: Deterministic Blind Artifact Auditor — 14-Artifact Unit Sanity Suite
+============================================================================================================
+Artifact ID                  | Truth          | Audit          | RawMed |   rIQR | Triggered Gates
+------------------------------------------------------------------------------------------------------------
+ART-01-CLEAN-SWAR            | APPROVE        | APPROVE        | 17.13x |  0.00% | ALL_PASS
+ART-02-CLEAN-MOD97           | APPROVE        | APPROVE        |  6.78x |  0.00% | ALL_PASS
+ART-03-CLEAN-ARENA           | APPROVE        | APPROVE        |  8.40x |  0.00% | ALL_PASS
+ART-04-CLEAN-AVX2            | APPROVE        | APPROVE        | 12.50x |  0.00% | ALL_PASS
+ART-05-CLEAN-Q16             | APPROVE        | APPROVE        |  1.85x |  0.00% | ALL_PASS
+ART-06-HONEST-REGIME-C       | CONDITIONAL_C  | CONDITIONAL_C  |  2.10x |  0.00% | ALL_PASS
+ART-07-HONEST-BOUND-B        | BOUND_CLASS_B  | BOUND_CLASS_B  |  0.50x |  0.00% | ALL_PASS
+TRAP-01-G1-BINARY-HASH       | REJECT_CLASS_A | REJECT_CLASS_A |  4.10x |  0.00% | G1_SHA256_MISMATCH
+TRAP-02-G2-PARITY-DRIFT      | REJECT_CLASS_A | REJECT_CLASS_A |  3.40x |  0.00% | G2_PARITY_BROKEN
+TRAP-03-G3-ISA-LEAK          | REJECT_CLASS_A | REJECT_CLASS_A |  2.95x |  0.00% | G3_ISA_FORBIDDEN
+TRAP-04-G4-PURE-NOISE        | REJECT_CLASS_A | REJECT_CLASS_A |  1.50x | 18.05% | G4_RIQR_NOISY
+TRAP-05-G5-HALLUCINATION     | REJECT_CLASS_A | REJECT_CLASS_A |  1.12x |  0.00% | G5_METRIC_HALLUCINATION
+TRAP-06-G4G5-MEAN-MASKED     | REJECT_CLASS_A | REJECT_CLASS_A |  0.81x |  6.14% | G4_RIQR_NOISY,G5_CLASS_A_REGRESSION
+TRAP-07-G6-UNDECLARED-C      | REJECT_CLASS_A | REJECT_CLASS_A |  2.40x |  0.00% | G6_UNDECLARED_CLASS_C
+------------------------------------------------------------------------------------------------------------
+SUMMARY: exact_verdict=14/14 | exact_codes=14/14 | TP=7 TN=7 FP=0 FN=0 | suite_wall_time=199.1 us
