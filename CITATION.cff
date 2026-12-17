@@ -1,11 +1,11 @@
 cff-version: 1.2.0
 message: "If you use this artifact or methodology, please cite it as below."
 title: "blind-artifact-audit: Adversarial Blind Artifact Review Protocol for AI-Assisted Engineering (ZND-05)"
-version: "1.1.0"
-date-released: "2026-12-16"
+version: "1.2.0"
+date-released: "2026-12-17"
 license: MIT
 repository-code: "https://github.com/merun-labs/blind-artifact-audit"
-doi: "10.5281/zenodo.25305926"
+doi: "10.5281/zenodo.25305925"
 authors:
   - family-names: "Morbeck"
     given-names: "R."
